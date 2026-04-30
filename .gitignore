@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+.ipynb_checkpoints/
+
+data/*.zip
+data/u.data
+data/u.item
+data/ml-100k/
